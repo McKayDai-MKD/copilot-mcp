@@ -187,6 +187,7 @@ python -m unittest discover -s tests -v
 | [`goal-loop-budget`](https://github.com/McKayDai-MKD/goal-loop-budget) | 什么时候停下来问人 |
 | [`fsm-replay-limits`](https://github.com/McKayDai-MKD/fsm-replay-limits) | 存档能撑住多少次改动 |
 | [`agent-pitfalls`](https://github.com/McKayDai-MKD/agent-pitfalls) | 一定会撞上的故障集 |
+| [`rag-cited`](https://github.com/McKayDai-MKD/rag-cited) | **答案的责任**：说得对不对、出处在哪、不知道就说不知道 |
 
 两者的分工：`agent-permission-guard` 看的是**流程结构**（状态、跳转、不可逆动作是否经过审批），本仓库看的是**数据可达性**（一次工具调用能摸到哪些行）。前者回答"这个流程允许跑吗"，后者回答"跑起来之后它能看见什么"。两个都要。
 
